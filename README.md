@@ -5,11 +5,16 @@
 
 <br/>
 
-### `JAVA` &nbsp;·&nbsp; `SOFTWARE DEVELOPMENT` &nbsp;·&nbsp; `FULL STACK`
+### ✦ JAVA &nbsp;·&nbsp; SOFTWARE DEVELOPMENT &nbsp;·&nbsp; FULL STACK ✦
 
-<a href="https://www.linkedin.com/in/kishanchauhan-it"><img src="https://img.shields.io/badge/LINKEDIN-Connect-C9A77C?style=for-the-badge&logo=linkedin&logoColor=1A1015" alt="LinkedIn" /></a>
-<a href="https://kisnn22-portfolio.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-A92745?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/kisnn22"><img src="https://img.shields.io/badge/GITHUB-Follow-302027?style=for-the-badge&logo=github&logoColor=F1D8BD" alt="GitHub" /></a>
+<p>
+  <a href="https://github.com/kisnn22">
+    <img src="https://img.shields.io/badge/GITHUB-Explore%20Profile-C9A77C?style=for-the-badge&logo=github&logoColor=1A1015" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-A92745?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 **Building with curiosity. Learning with intent. Improving with every commit.**
 
@@ -17,82 +22,98 @@
 
 ---
 
-## `01` — ABOUT
+<h2 align="center">01 &nbsp; / &nbsp; ABOUT ME</h2>
 
 I'm a **B.Sc. Information Technology graduate** interested in building practical software applications and growing as a Software Developer.
 
-I have a foundation in **Java, Object-Oriented Programming, SQL and web technologies**, along with foundational exposure to Spring Boot. I enjoy understanding how applications work across the frontend, backend and data layers.
+I have a foundation in **Java, Object-Oriented Programming, SQL and web technologies**, along with foundational exposure to Spring Boot.
 
-My focus is on strengthening core development skills, writing better code and building projects that solve practical problems.
+I enjoy understanding how applications work across frontend, backend and database layers.
+
+My goal is to continuously improve my development skills and build software that solves real-world problems.
 
 ---
 
-## `02` — TECHNOLOGY STACK
+<h2 align="center">02 &nbsp; / &nbsp; TECHNOLOGY STACK</h2>
 
-| AREA | TECHNOLOGIES |
-|:--|:--|
-| **Programming** | Java · JavaScript *(foundational)* |
-| **Backend** | Spring Boot *(foundational)* · Python · Flask |
-| **Frontend** | HTML5 · CSS3 · XML |
-| **Database & Cloud** | SQL · MySQL · Firebase Realtime Database |
-| **Tools** | Git · GitHub · IntelliJ IDEA · VS Code · Postman |
-| **Other** | Android Development · ESP32-CAM · Arduino IDE · IoT |
+### ◈ Programming
+<p>
+  <img src="https://img.shields.io/badge/Java-C9A77C?style=for-the-badge&logo=openjdk&logoColor=1A1015" />
+  <img src="https://img.shields.io/badge/JavaScript-302027?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JAVA-CORE%20FOUNDATION-C9A77C?style=flat-square&logo=openjdk&logoColor=1A1015" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-MYSQL-A92745?style=flat-square&logo=mysql&logoColor=white" alt="SQL and MySQL" />
-  <img src="https://img.shields.io/badge/WEB-HTML%20%2F%20CSS-302027?style=flat-square&logo=html5&logoColor=F1D8BD" alt="HTML and CSS" />
-  <img src="https://img.shields.io/badge/TOOLS-GIT%20%2F%20GITHUB-C9A77C?style=flat-square&logo=github&logoColor=1A1015" alt="Git and GitHub" />
+### ◈ Backend & Database
+<p>
+  <img src="https://img.shields.io/badge/Spring%20Boot-A92745?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-302027?style=for-the-badge&logo=mysql&logoColor=F1D8BD" />
+  <img src="https://img.shields.io/badge/Python-C9A77C?style=for-the-badge&logo=python&logoColor=1A1015" />
+  <img src="https://img.shields.io/badge/Firebase-A92745?style=for-the-badge&logo=firebase&logoColor=white" />
+</p>
+
+### ◈ Frontend & Tools
+<p>
+  <img src="https://img.shields.io/badge/HTML5-C9A77C?style=for-the-badge&logo=html5&logoColor=1A1015" />
+  <img src="https://img.shields.io/badge/CSS3-302027?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-A92745?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-C9A77C?style=for-the-badge&logo=github&logoColor=1A1015" />
+  <img src="https://img.shields.io/badge/Postman-302027?style=for-the-badge&logo=postman&logoColor=white" />
 </p>
 
 ---
 
-## `03` — FEATURED PROJECT
+<h2 align="center">03 &nbsp; / &nbsp; FEATURED PROJECT</h2>
 
-### ◈ Smart Portable GST Compliance System
+<h3 align="center">◈ Smart Portable GST Compliance System</h3>
 
-<sub>ACADEMIC PROJECT &nbsp;·&nbsp; 2025–2026</sub>
+<p align="center">
+  <img src="https://img.shields.io/badge/ACADEMIC%20PROJECT-2025--2026-C9A77C?style=flat-square" />
+</p>
 
-An academic project integrating an Android application, IoT hardware and cloud-based processing to support GST invoice compliance.
+An IoT-based academic project integrating an Android application, hardware components and cloud-based processing to support GST invoice compliance.
 
-**Key components**
-- Android application developed using **Java and XML**.
-- Backend processing using **Python and Flask**.
-- OCR integration using **Google Vision API**.
-- Invoice data integration with **Firebase Realtime Database**.
-- Image capture using **ESP32-CAM** hardware.
+**Core Components**
 
-**Project focus:** invoice capture, OCR-based data extraction, GST validation and cloud-connected processing.
-
----
-
-## `04` — EDUCATION
-
-**B.Sc. Information Technology**  
-St. John College of Humanities and Sciences  
-`2023 — 2026` &nbsp;·&nbsp; **CGPI: 9.0 / 10**
+- Android application developed using Java and XML.
+- Python Flask backend processing.
+- Google Vision API for OCR integration.
+- Firebase Realtime Database.
+- ESP32-CAM for image capture.
+- Invoice scanning, GST validation and duplicate detection.
 
 ---
 
-## `05` — CURRENT LEARNING
+<h2 align="center">04 &nbsp; / &nbsp; EDUCATION</h2>
 
-- Strengthening **Core Java** and Object-Oriented Programming.
-- Learning **Spring Boot** and REST API development.
+### B.Sc. Information Technology
+
+**St. John College of Humanities and Sciences**
+
+`2023 – 2026` &nbsp; | &nbsp; **CGPI: 9.0 / 10**
+
+---
+
+<h2 align="center">05 &nbsp; / &nbsp; CURRENT LEARNING</h2>
+
+- Strengthening Core Java and OOP concepts.
+- Learning Spring Boot and REST API development.
 - Improving SQL and database management.
 - Practising Data Structures and Algorithms.
-- Building full-stack development fundamentals.
+- Developing full-stack application fundamentals.
 
 ---
 
-## `06` — LET'S CONNECT
+<h2 align="center">06 &nbsp; / &nbsp; CONNECT WITH ME</h2>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/kisnn22">
+    <img src="https://img.shields.io/badge/GitHub-kisnn22-C9A77C?style=for-the-badge&logo=github&logoColor=1A1015" />
+  </a>
+</p>
 
-<a href="https://www.linkedin.com/in/kishanchauhan-it"><img src="https://img.shields.io/badge/LINKEDIN-Kishan%20Chauhan-C9A77C?style=for-the-badge&logo=linkedin&logoColor=1A1015" alt="LinkedIn profile" /></a>
-<a href="https://kisnn22-portfolio.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-My%20Work-A92745?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" /></a>
+<p align="center">
+  <sub>✦ LEARN · BUILD · IMPROVE · REPEAT ✦</sub>
+</p>
 
-<br/><br/>
-
-<sub>✦ &nbsp; LEARNING CONTINUOUSLY &nbsp; · &nbsp; BUILDING CONSISTENTLY &nbsp; · &nbsp; GROWING AS A DEVELOPER &nbsp; ✦</sub>
-
-</div>
+<p align="center">
+  <i>One commit at a time.</i>
+</p>
